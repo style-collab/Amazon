@@ -1,0 +1,12 @@
+/* TEAM */
+Project: Amazon
+Website: https://amazonhelp.co.uk/
+Purpose: Independent shopping assistance concept
+Status: Private testing preview
+
+/* THANKS */
+Created with assistance from OpenAI ChatGPT.
+
+/* NOTICE */
+This is an independent concept and is not an official Amazon website or support channel.
+Do not submit real customer or payment information.
