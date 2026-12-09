@@ -1,0 +1,11 @@
+{
+  "name": "ShopperAssist",
+  "short_name": "ShopperAssist",
+  "description": "Independent shopping assistance concept — private testing preview.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#131921",
+  "theme_color": "#131921",
+  "icons": []
+}
