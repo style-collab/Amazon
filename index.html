@@ -1,830 +1,844 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#131921">
-<title>Amazon Complaints Portal | Proposal</title>
-
-<link rel="icon" type="image/png" href="assets/favicon.png">
-
-<style>
-:root {
-  --navy: #131921;
-  --blue: #232F3E;
-  --orange: #FF9900;
-  --white: #FFFFFF;
-  --light: #EAEDED;
-  --text: #0F1111;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f5f6f6;
-  color: var(--text);
-  line-height: 1.6;
-}
-
-.proposal-notice {
-  background: #fff4dc;
-  color: #624300;
-  text-align: center;
-  padding: 9px 12px;
-  font-size: 12px;
-}
-
-header {
-  background: var(--navy);
-  color: white;
-}
-
-.navbar {
-  max-width: 1200px;
-  margin: auto;
-  padding: 16px 25px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: white;
-  text-decoration: none;
-}
-
-.brand img {
-  width: 58px;
-  height: 43px;
-  object-fit: contain;
-  background: white;
-  border-radius: 4px;
-  padding: 3px;
-}
-
-.brand strong {
-  font-size: 18px;
-}
-
-.brand small {
-  display: block;
-  font-size: 10px;
-  color: #cbd2d9;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-nav {
-  display: flex;
-  gap: 22px;
-  align-items: center;
-}
-
-nav a {
-  text-decoration: none;
-  color: white;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: var(--orange);
-}
-
-.nav-button {
-  background: var(--orange);
-  color: #111;
-  padding: 10px 16px;
-  border-radius: 4px;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.hero {
-  background: linear-gradient(120deg, #232F3E, #131921);
-  color: white;
-  padding: 65px 25px 90px;
-}
-
-.hero-content {
-  max-width: 1150px;
-  margin: auto;
-}
-
-.eyebrow {
-  color: #ffb84d;
-  font-size: 12px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  font-weight: bold;
-}
-
-.hero h1 {
-  font-size: clamp(34px, 5vw, 55px);
-  line-height: 1.1;
-  margin: 15px 0;
-  max-width: 700px;
-}
-
-.hero p {
-  max-width: 620px;
-  color: #d9e0e6;
-  font-size: 16px;
-}
-
-.hero-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 25px;
-}
-
-.hero-tags span {
-  border: 1px solid #64717e;
-  padding: 7px 13px;
-  border-radius: 25px;
-  font-size: 12px;
-}
-
-main {
-  max-width: 1150px;
-  margin: -38px auto 0;
-  padding: 0 20px;
-  position: relative;
-}
-
-.form-card {
-  background: white;
-  border-radius: 9px;
-  box-shadow: 0 12px 35px rgba(0,0,0,.10);
-  border: 1px solid #e0e4e4;
-  overflow: hidden;
-}
-
-.form-heading {
-  padding: 25px 30px;
-  border-bottom: 1px solid #ddd;
-}
-
-.form-heading h2 {
-  font-size: 24px;
-  margin-bottom: 5px;
-}
-
-.form-heading p {
-  color: #565959;
-  font-size: 13px;
-}
-
-.demo-label {
-  display: inline-block;
-  margin-top: 12px;
-  background: #edf7ef;
-  color: #28633a;
-  padding: 6px 12px;
-  border-radius: 20px;
-  font-size: 11px;
-  font-weight: bold;
-}
-
-form {
-  padding: 28px 30px;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.field.full {
-  grid-column: 1 / -1;
-}
-
-label {
-  display: block;
-  font-size: 13px;
-  font-weight: bold;
-  margin-bottom: 7px;
-}
-
-input, select, textarea {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #b8bfc1;
-  border-radius: 5px;
-  font-size: 14px;
-  font-family: inherit;
-  outline: none;
-  background: white;
-}
-
-input:focus, select:focus, textarea:focus {
-  border-color: #e68a00;
-  box-shadow: 0 0 0 3px rgba(255,153,0,.15);
-}
-
-textarea {
-  min-height: 130px;
-  resize: vertical;
-}
-
-.hint {
-  color: #687174;
-  font-size: 11px;
-  margin-top: 6px;
-}
-
-.form-footer {
-  margin-top: 22px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-
-.form-footer p {
-  color: #687174;
-  font-size: 11px;
-  max-width: 550px;
-}
-
-.submit-button {
-  background: var(--orange);
-  border: none;
-  padding: 14px 24px;
-  border-radius: 5px;
-  font-weight: bold;
-  cursor: pointer;
-  font-size: 14px;
-  min-width: 180px;
-}
-
-.submit-button:hover {
-  background: #f3a847;
-}
-
-.success-message {
-  display: none;
-  margin: 0 30px 25px;
-  background: #edf7ef;
-  color: #245b32;
-  border: 1px solid #b8d9bf;
-  border-radius: 5px;
-  padding: 15px;
-  font-size: 13px;
-}
-
-.section {
-  padding: 65px 0;
-}
-
-.section-title {
-  text-align: center;
-  max-width: 650px;
-  margin: 0 auto 32px;
-}
-
-.section-title h2 {
-  font-size: 30px;
-  margin: 8px 0;
-}
-
-.section-title p {
-  color: #565959;
-  font-size: 14px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.card {
-  background: white;
-  padding: 25px;
-  border: 1px solid #e1e5e5;
-  border-radius: 8px;
-}
-
-.card-icon {
-  background: #fff2dc;
-  color: #9a5b00;
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border-radius: 8px;
-  font-size: 21px;
-}
-
-.card h3 {
-  margin: 15px 0 7px;
-  font-size: 17px;
-}
-
-.card p {
-  font-size: 13px;
-  color: #565959;
-}
-
-.steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.step {
-  display: flex;
-  gap: 14px;
-}
-
-.step-number {
-  background: var(--blue);
-  color: white;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  font-weight: bold;
-}
-
-.step h3 {
-  font-size: 15px;
-  margin-bottom: 5px;
-}
-
-.step p {
-  font-size: 12px;
-  color: #565959;
-}
-
-.faq {
-  max-width: 800px;
-  margin: auto;
-}
-
-details {
-  background: white;
-  border: 1px solid #e0e4e4;
-  border-radius: 6px;
-  padding: 17px;
-  margin-bottom: 12px;
-}
-
-summary {
-  cursor: pointer;
-  font-weight: bold;
-  font-size: 14px;
-}
-
-details p {
-  margin-top: 12px;
-  color: #565959;
-  font-size: 13px;
-}
-
-footer {
-  background: var(--navy);
-  color: white;
-  padding: 35px 20px;
-  margin-top: 20px;
-}
-
-.footer-content {
-  max-width: 1150px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-footer p {
-  font-size: 11px;
-  color: #bfc8d1;
-  margin-top: 5px;
-}
-
-.footer-note {
-  color: #ffbd5b;
-  font-size: 11px;
-  text-align: right;
-}
-
-@media(max-width: 760px) {
-  .navbar {
-    flex-wrap: wrap;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Amazon Help &amp; Complaints Guide | Orders, Returns &amp; Refunds</title>
+  <meta name="description" content="Independent Amazon help and complaints guide covering orders, delivery problems, returns, refunds, account issues and official customer service resources.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#131921">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Independent Amazon Help &amp; Complaints Guide">
+  <meta property="og:description" content="Guidance for Amazon orders, deliveries, returns, refunds, account questions and complaints.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Independent Amazon Help &amp; Complaints Guide">
+  <meta name="twitter:description" content="Independent guidance for Amazon orders, returns, refunds and complaints.">
+
+  <!-- Add your canonical URL after connecting your final public domain:
+  <link rel="canonical" href="https://your-domain.example/">
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Independent Amazon Help and Complaints Guide",
+    "description": "Independent information about Amazon orders, delivery problems, returns, refunds, account questions and complaints.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Independent Amazon Help Guide",
+      "email": "customerservicelivepro@gmail.com"
+    }
   }
+  </script>
 
-  nav {
-    width: 100%;
-    overflow-x: auto;
-    gap: 18px;
-    padding: 8px 0;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does the help form send information automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The form prepares a draft in the visitor's default email application. The visitor must review the message and press Send."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this Amazon's official customer service website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. This is an independent help guide and is not affiliated with, sponsored by or endorsed by Amazon."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where can I get official Amazon customer service?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sign in through Amazon's official website or app and use the customer service options available for your account and region."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I email my Amazon password or security code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Do not include passwords, one-time security codes or complete payment-card details in an email help request."
+        }
+      }
+    ]
   }
+  </script>
 
-  nav a {
-    white-space: nowrap;
-  }
+  <style>
+    :root {
+      --amazon-dark: #131921;
+      --amazon-navy: #232f3e;
+      --amazon-orange: #ff9900;
+      --amazon-yellow: #ffd814;
+      --amazon-yellow-hover: #f7ca00;
+      --amazon-link: #007185;
+      --background: #eaeded;
+      --text: #0f1111;
+      --muted: #565959;
+      --border: #d5d9d9;
+      --white: #ffffff;
+    }
 
-  .hero {
-    padding: 45px 20px 70px;
-  }
+    * {
+      box-sizing: border-box;
+    }
 
-  main {
-    padding: 0 13px;
-  }
+    html {
+      scroll-behavior: smooth;
+    }
 
-  .form-grid,
-  .cards,
-  .steps {
-    grid-template-columns: 1fr;
-  }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
 
-  .field.full {
-    grid-column: auto;
-  }
+    a {
+      color: var(--amazon-link);
+    }
 
-  form {
-    padding: 22px 18px;
-  }
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--amazon-orange);
+      outline-offset: 3px;
+    }
 
-  .form-heading {
-    padding: 22px 18px;
-  }
+    .top-notice {
+      padding: 9px 18px;
+      background: #fff3cd;
+      color: #5f4700;
+      text-align: center;
+      font-size: 13px;
+      font-weight: bold;
+    }
 
-  .form-footer {
-    flex-direction: column;
-    align-items: stretch;
-  }
+    .site-header {
+      padding: 15px 5%;
+      background: var(--amazon-dark);
+      color: var(--white);
+    }
 
-  .submit-button {
-    width: 100%;
-  }
+    .header-inner {
+      width: min(100%, 1100px);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
 
-  .success-message {
-    margin: 0 18px 20px;
-  }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      text-decoration: none;
+    }
 
-  .section {
-    padding: 45px 5px;
-  }
+    .logo-box {
+      display: flex;
+      align-items: center;
+      padding: 8px 12px;
+      background: var(--white);
+      border-radius: 5px;
+    }
 
-  .section-title h2 {
-    font-size: 25px;
-  }
+    .logo-box img {
+      display: block;
+      width: 105px;
+      height: auto;
+    }
 
-  .footer-content {
-    flex-direction: column;
-  }
+    .brand small {
+      max-width: 105px;
+      color: #dddddd;
+      font-size: 11px;
+      line-height: 1.3;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
 
-  .footer-note {
-    text-align: left;
-  }
-}
-</style>
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--white);
+      font-size: 14px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--amazon-orange);
+    }
+
+    .hero {
+      padding: 52px 18px 76px;
+      background: linear-gradient(135deg, var(--amazon-dark), var(--amazon-navy));
+      color: var(--white);
+      text-align: center;
+    }
+
+    .hero-content {
+      width: min(100%, 820px);
+      margin: auto;
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 5vw, 46px);
+      line-height: 1.15;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: #f0f2f2;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .button-primary {
+      background: var(--amazon-yellow);
+      border-color: #fcd200;
+      color: var(--text);
+    }
+
+    .button-primary:hover {
+      background: var(--amazon-yellow-hover);
+    }
+
+    .button-secondary {
+      background: var(--amazon-orange);
+      border-color: #ff8f00;
+      color: var(--amazon-dark);
+    }
+
+    .hero-note {
+      margin-top: 18px !important;
+      font-size: 13px;
+    }
+
+    .container {
+      width: min(calc(100% - 30px), 1000px);
+      margin: auto;
+    }
+
+    .form-card {
+      position: relative;
+      max-width: 740px;
+      margin: -36px auto 38px;
+      padding: 28px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 6px 22px rgba(15, 17, 17, 0.13);
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      color: var(--amazon-navy);
+      line-height: 1.25;
+    }
+
+    .form-card h2 {
+      margin-top: 0;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #888c8c;
+      border-radius: 7px;
+      background: var(--white);
+      color: var(--text);
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--amazon-orange);
+      box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.25);
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .submit-button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 13px 18px;
+      border: 1px solid #fcd200;
+      border-radius: 8px;
+      background: var(--amazon-yellow);
+      color: var(--text);
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .submit-button:hover {
+      background: var(--amazon-yellow-hover);
+    }
+
+    .notice {
+      margin-top: 18px;
+      padding: 14px;
+      background: #fff8e8;
+      border: 1px solid #f0c36d;
+      border-radius: 7px;
+      font-size: 13px;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    #formStatus {
+      min-height: 1.4em;
+      margin-bottom: 0;
+      color: var(--amazon-navy);
+      font-size: 13px;
+    }
+
+    #fallbackLink[hidden] {
+      display: none;
+    }
+
+    #fallbackLink {
+      display: inline-block;
+      margin-top: 8px;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 18px 0 30px;
+      scroll-margin-top: 20px;
+    }
+
+    .section-title {
+      margin: 12px 0 24px;
+      text-align: center;
+    }
+
+    .section-intro {
+      max-width: 760px;
+      margin: -12px auto 24px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      padding: 22px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: var(--amazon-navy);
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .complaint-panel {
+      padding: 25px;
+      background: var(--white);
+      border-left: 5px solid var(--amazon-orange);
+      border-radius: 7px;
+    }
+
+    .complaint-panel h2 {
+      margin-top: 0;
+    }
+
+    details {
+      margin-bottom: 10px;
+      padding: 16px 18px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+    }
+
+    summary {
+      color: var(--amazon-navy);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    details p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .official-support {
+      margin: 10px 0 32px;
+      padding: 27px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    footer {
+      padding: 28px 18px;
+      background: var(--amazon-dark);
+      color: #dddddd;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 7px 0;
+    }
+
+    footer a {
+      color: var(--amazon-orange);
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 700px) {
+      .header-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 40px 16px 65px;
+      }
+
+      .form-card {
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-
-<div class="proposal-notice">
-  PRIVATE PROPOSAL DEMONSTRATION · Not an official Amazon customer-support website
-</div>
-
-<header>
-  <div class="navbar">
-
-    <a href="#" class="brand">
-      <img src="assets/amazon-smile-mark.jpg" alt="Amazon smile logo">
-      <span>
-        <strong>Customer Experience</strong>
-        <small>Complaints &amp; Enquiries Concept</small>
-      </span>
-    </a>
-
-    <nav>
-      <a href="#complaint">Complaints</a>
-      <a href="#services">Support Areas</a>
-      <a href="#process">How It Works</a>
-      <a href="#faq">FAQs</a>
-    </nav>
-
-    <a href="#complaint" class="nav-button">Make a Claim</a>
-
+  <div class="top-notice">
+    Independent help guide — not Amazon’s official customer service website.
   </div>
-</header>
 
-<section class="hero">
-  <div class="hero-content">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Independent Amazon Help Guide home">
+        <span class="logo-box">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+            alt="Amazon"
+            width="105"
+            height="32"
+          >
+        </span>
+        <small>Independent help guide</small>
+      </a>
 
-    <div class="eyebrow">A clearer customer experience</div>
-
-    <h1>Your concern matters.<br>Let's make it right.</h1>
-
-    <p>
-      A streamlined complaints and enquiries experience concept
-      designed to help customers explain an issue, provide relevant
-      reference details and understand the next steps.
-    </p>
-
-    <div class="hero-tags">
-      <span>Orders & Delivery</span>
-      <span>Returns & Refunds</span>
-      <span>Account Assistance</span>
-      <span>Product Concerns</span>
+      <nav aria-label="Main navigation">
+        <a href="#support">Help Request</a>
+        <a href="#topics">Help Topics</a>
+        <a href="#complaints">Complaints</a>
+        <a href="#faq">FAQs</a>
+        <a href="#official">Official Support</a>
+      </nav>
     </div>
+  </header>
 
-  </div>
-</section>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Amazon Help &amp; Complaints Guide</h1>
+        <p>
+          Independent information about Amazon orders, delivery problems,
+          returns, refunds, payments, account questions and complaints.
+          Prepare an email request or find Amazon’s official support resources.
+        </p>
 
-<main>
-
-<section class="form-card" id="complaint">
-
-  <div class="form-heading">
-    <h2>Submit a Complaint or Enquiry</h2>
-    <p>Complete the details below to document your concern.</p>
-    <span class="demo-label">DEMONSTRATION FORM · NO DATA TRANSMITTED</span>
-  </div>
-
-  <form id="complaintForm">
-
-    <div class="form-grid">
-
-      <div class="field">
-        <label for="name">Full Name *</label>
-        <input id="name" name="name" type="text"
-          placeholder="Enter your full name" required>
-      </div>
-
-      <div class="field">
-        <label for="email">Email Address *</label>
-        <input id="email" name="email" type="email"
-          placeholder="name@example.com" required>
-      </div>
-
-      <div class="field">
-        <label for="phone">Phone Number</label>
-        <input id="phone" name="phone" type="tel"
-          placeholder="Include country code">
-      </div>
-
-      <div class="field">
-        <label for="reference">Order / Case Reference</label>
-        <input id="reference" name="reference" type="text"
-          placeholder="Enter your reference number">
-      </div>
-
-      <div class="field">
-        <label for="category">Complaint Category *</label>
-        <select id="category" name="category" required>
-          <option value="">Select a category</option>
-          <option>Order or Delivery</option>
-          <option>Return or Refund</option>
-          <option>Payment or Billing</option>
-          <option>Account Assistance</option>
-          <option>Product Quality</option>
-          <option>Other Enquiry</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="country">Country / Region *</label>
-        <select id="country" name="country" required>
-          <option value="">Select your country</option>
-          <option>United States</option>
-          <option>United Kingdom</option>
-          <option>Canada</option>
-          <option>Australia</option>
-          <option>Kenya</option>
-          <option>India</option>
-          <option>Germany</option>
-          <option>France</option>
-          <option>Other</option>
-        </select>
-      </div>
-
-      <div class="field full">
-        <label for="details">Complaint / Enquiry Details *</label>
-        <textarea id="details" name="details"
-          placeholder="Explain what happened and what outcome you are requesting..."
-          required></textarea>
-
-        <div class="hint">
-          Use fictional test information only. Never enter passwords,
-          payment-card details or sensitive personal information.
+        <div class="hero-actions">
+          <a class="button button-primary" href="#support">
+            Prepare Help Request
+          </a>
+          <a
+            class="button button-secondary"
+            href="mailto:customerservicelivepro@gmail.com?subject=Amazon%20help%20or%20complaint"
+          >
+            Email Directly
+          </a>
         </div>
+
+        <p class="hero-note">
+          Email drafts are not sent automatically. For account-specific help,
+          use Amazon’s official website or app.
+        </p>
       </div>
+    </section>
 
+    <div class="container">
+      <section class="form-card" id="support">
+        <h2>Prepare an Amazon Help or Complaint Email</h2>
+        <p>
+          Complete this form to prepare an email addressed to
+          <strong>customerservicelivepro@gmail.com</strong>.
+        </p>
+
+        <form
+          id="helpForm"
+          action="mailto:customerservicelivepro@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="fullName">Full Name</label>
+          <input
+            id="fullName"
+            name="fullName"
+            type="text"
+            autocomplete="name"
+            maxlength="100"
+            placeholder="Enter your name"
+            required
+          >
+
+          <label for="email">Your Email Address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            maxlength="150"
+            placeholder="Enter your email address"
+            required
+          >
+
+          <label for="issue">Help or Complaint Topic</label>
+          <select id="issue" name="issue" required>
+            <option value="">Choose a topic</option>
+            <option value="Amazon complaint">Amazon complaint</option>
+            <option value="Order status">Order status</option>
+            <option value="Missing or delayed delivery">Missing or delayed delivery</option>
+            <option value="Return or refund">Return or refund</option>
+            <option value="Payment question">Payment question</option>
+            <option value="Account question">Account question</option>
+            <option value="Prime membership">Prime membership</option>
+            <option value="Other">Other</option>
+          </select>
+
+          <label for="orderId">Order ID (optional)</label>
+          <input
+            id="orderId"
+            name="orderId"
+            type="text"
+            autocomplete="off"
+            maxlength="80"
+            placeholder="Enter an order ID, if relevant"
+          >
+
+          <label for="description">Describe Your Issue or Complaint</label>
+          <textarea
+            id="description"
+            name="description"
+            rows="6"
+            maxlength="2000"
+            placeholder="Explain what happened and the help or resolution you are seeking"
+            required
+          ></textarea>
+
+          <div class="notice">
+            <strong>What happens when you submit:</strong>
+            Your device’s default email application should open with a prepared
+            draft. Review the information and press <strong>Send</strong> yourself.
+            Nothing is sent automatically.
+            <br><br>
+            Do not include your Amazon password, one-time security code or full
+            payment-card number.
+          </div>
+
+          <button class="submit-button" type="submit">
+            Open Email Draft
+          </button>
+
+          <p id="formStatus" role="status" aria-live="polite"></p>
+
+          <a
+            id="fallbackLink"
+            href="mailto:customerservicelivepro@gmail.com"
+            hidden
+          >
+            Try opening the prepared email again
+          </a>
+
+          <noscript>
+            <p class="small">
+              If the form does not work without JavaScript, email
+              <a href="mailto:customerservicelivepro@gmail.com">
+                customerservicelivepro@gmail.com
+              </a>
+              directly.
+            </p>
+          </noscript>
+        </form>
+      </section>
+
+      <section class="section" id="topics">
+        <h2 class="section-title">Amazon Customer Help Topics</h2>
+        <p class="section-intro">
+          General guidance for common Amazon order, delivery, return, refund,
+          payment and account questions.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Amazon Orders &amp; Deliveries</h3>
+            <p>
+              Review order details and tracking information in your Amazon
+              account. Delivery estimates and available options can vary by
+              item, seller, location and delivery service.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Amazon Returns &amp; Refunds</h3>
+            <p>
+              Return eligibility depends on the product, seller and applicable
+              return policy. Use your account’s Returns &amp; Orders area to
+              review available return and refund options.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Account &amp; Payment Questions</h3>
+            <p>
+              Review payment methods, subscriptions and account activity through
+              Amazon’s official website or app. Never email your password or a
+              one-time security code.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Prime Membership</h3>
+            <p>
+              For questions about Prime charges, benefits, renewal or
+              cancellation, review the membership settings and current terms in
+              your official Amazon account.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="complaints">
+        <div class="complaint-panel">
+          <h2>Preparing an Amazon Complaint</h2>
+          <p>
+            A clear complaint should explain what happened, when it happened,
+            the relevant order ID and the resolution you are seeking. Keep
+            copies of order confirmations, delivery updates, return records and
+            previous support communications.
+          </p>
+          <p>
+            You can use the form above to prepare an email containing these
+            details. For a complaint requiring access to your Amazon account,
+            payment information or order history, use Amazon’s official
+            customer-service channels.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <h2 class="section-title">Amazon Help &amp; Complaints FAQs</h2>
+
+        <details>
+          <summary>Does the help form send information automatically?</summary>
+          <p>
+            No. It prepares a draft in your default email application. You must
+            review the message and press Send. If no email application is
+            configured, the draft may not open.
+          </p>
+        </details>
+
+        <details>
+          <summary>Is this Amazon’s official customer service website?</summary>
+          <p>
+            No. This is an independent help guide. It is not affiliated with,
+            sponsored by or endorsed by Amazon.
+          </p>
+        </details>
+
+        <details>
+          <summary>Where can I get official Amazon customer service?</summary>
+          <p>
+            Sign in through Amazon’s official website or app and use the
+            customer-service options available for your account and region.
+          </p>
+        </details>
+
+        <details>
+          <summary>Should I email my Amazon password or security code?</summary>
+          <p>
+            No. Do not include passwords, one-time security codes or complete
+            payment-card details in an email help request.
+          </p>
+        </details>
+      </section>
+
+      <section class="official-support" id="official">
+        <h2>Need Official Amazon Customer Service?</h2>
+        <p>
+          For order-specific assistance, returns, refunds, account problems or
+          ```html
+      <section class="official-support" id="official">
+        <h2>Need Official Amazon Customer Service?</h2>
+
+        <p>
+          For order-specific assistance, returns, refunds, account problems or
+          an official complaint, sign in through Amazon’s official website.
+        </p>
+
+        <a
+          class="button button-primary"
+          href="https://www.amazon.com/gp/help/customer/display.html"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit Official Amazon Customer Service
+        </a>
+      </section>
     </div>
+  </main>
 
-    <div class="form-footer">
-      <p>
-        This is a private proposal demonstration. Submissions are not
-        transmitted or stored. A production version would require an
-        approved secure integration and privacy review.
-      </p>
-
-      <button class="submit-button" type="submit">
-        Submit Demonstration
-      </button>
-    </div>
-
-  </form>
-
-  <div class="success-message" id="successMessage" role="status">
-    Demonstration submitted successfully in this browser.
-    No information has been transmitted or stored.
-  </div>
-
-</section>
-
-<section class="section" id="services">
-
-  <div class="section-title">
-    <div class="eyebrow">Customer assistance</div>
-    <h2>How Can We Help You?</h2>
+  <footer>
     <p>
-      A clear starting point for common customer concerns.
+      <strong>Independent Amazon Help &amp; Complaints Guide</strong>
     </p>
-  </div>
 
-  <div class="cards">
-
-    <div class="card">
-      <div class="card-icon">↗</div>
-      <h3>Orders & Delivery</h3>
-      <p>
-        Questions about delayed, missing, damaged or incorrectly
-        delivered orders.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">↺</div>
-      <h3>Returns & Refunds</h3>
-      <p>
-        Return progress, refund enquiries, replacements and
-        return-related concerns.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">◎</div>
-      <h3>Payments & Accounts</h3>
-      <p>
-        Billing enquiries, payment questions and account
-        assistance requests.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-<section class="section" id="process">
-
-  <div class="section-title">
-    <div class="eyebrow">Simple process</div>
-    <h2>Designed Around Clarity</h2>
     <p>
-      A proposed customer journey that keeps each stage easy to understand.
+      This website is not affiliated with, sponsored by or endorsed by
+      Amazon.com, Inc. or its affiliates.
     </p>
-  </div>
 
-  <div class="steps">
+    <p>
+      Amazon, the Amazon logo and related marks belong to their respective
+      owners. Logo use does not imply endorsement.
+    </p>
 
-    <div class="step">
-      <div class="step-number">1</div>
-      <div>
-        <h3>Describe Your Issue</h3>
-        <p>
-          Select a category and provide the relevant order or case reference.
-        </p>
-      </div>
-    </div>
+    <p>
+      Email:
+      <a href="mailto:customerservicelivepro@gmail.com">
+        customerservicelivepro@gmail.com
+      </a>
+    </p>
+  </footer>
 
-    <div class="step">
-      <div class="step-number">2</div>
-      <div>
-        <h3>Review the Details</h3>
-        <p>
-          An approved workflow could validate the details and route the case.
-        </p>
-      </div>
-    </div>
+  <script>
+    const helpForm = document.getElementById("helpForm");
+    const formStatus = document.getElementById("formStatus");
+    const fallbackLink = document.getElementById("fallbackLink");
+    const recipient = "customerservicelivepro@gmail.com";
 
-    <div class="step">
-      <div class="step-number">3</div>
-      <div>
-        <h3>Receive an Update</h3>
-        <p>
-          A production service could provide a case reference and status updates.
-        </p>
-      </div>
-    </div>
+    helpForm.addEventListener("submit", function (event) {
+      event.preventDefault();
 
-  </div>
+      if (!helpForm.reportValidity()) {
+        return;
+      }
 
-</section>
+      const data = new FormData(helpForm);
 
-<section class="section" id="faq">
+      const message = [
+        "INDEPENDENT AMAZON HELP OR COMPLAINT REQUEST",
+        "",
+        "Full name: " + data.get("fullName"),
+        "Reply email: " + data.get("email"),
+        "Topic: " + data.get("issue"),
+        "Order ID: " + (data.get("orderId") || "Not provided"),
+        "",
+        "Description:",
+        data.get("description")
+      ].join("\n");
 
-  <div class="section-title">
-    <div class="eyebrow">Help centre concept</div>
-    <h2>Frequently Asked Questions</h2>
-    <p>Helpful information about the proposed experience.</p>
-  </div>
+      const mailtoLink =
+        "mailto:" + recipient +
+        "?subject=" + encodeURIComponent(
+          "Amazon help or complaint - " + data.get("issue")
+        ) +
+        "&body=" + encodeURIComponent(message);
 
-  <div class="faq">
+      fallbackLink.href = mailtoLink;
+      fallbackLink.hidden = false;
 
-    <details>
-      <summary>What information should I provide?</summary>
-      <p>
-        Provide a brief description of your concern and the relevant
-        order or case reference, if available. Never provide passwords
-        or full payment-card details.
-      </p>
-    </details>
+      formStatus.textContent =
+        "Your email application should open with a prepared draft. " +
+        "Review it and press Send. If nothing opens, use the retry link " +
+        "below or email " + recipient + " directly.";
 
-    <details>
-      <summary>Does this form submit a real complaint?</summary>
-      <p>
-        No. This is a private proposal demonstration. The form only
-        displays a local confirmation and does not contact Amazon
-        or transmit customer information.
-      </p>
-    </details>
-
-    <details>
-      <summary>How could I check my complaint status?</summary>
-      <p>
-        An approved production implementation could provide updates
-        through a secure and authenticated customer-support workflow.
-      </p>
-    </details>
-
-  </div>
-
-</section>
-
-</main>
-
-<footer>
-  <div class="footer-content">
-
-    <div>
-      <strong>Customer Experience · Complaints Portal Concept</strong>
-      <p>Private demonstration prepared for proposal and evaluation.</p>
-    </div>
-
-    <div class="footer-note">
-      Not an official live Amazon support channel.<br>
-      Production deployment requires authorization and approved integrations.
-    </div>
-
-  </div>
-</footer>
-
-<script>
-document.getElementById("complaintForm").addEventListener("submit", function(event) {
-
-  event.preventDefault();
-
-  if (!this.reportValidity()) {
-    return;
-  }
-
-  document.getElementById("successMessage").style.display = "block";
-
-  document.getElementById("successMessage").scrollIntoView({
-    behavior: "smooth",
-    block: "nearest"
-  });
-
-  this.reset();
-
-});
-</script>
-
+      window.location.href = mailtoLink;
+    });
+  </script>
 </body>
-  </html>
-  
+</html>
+          
