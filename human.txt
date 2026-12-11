@@ -1,12 +1,26 @@
+
 /* TEAM */
-Project: Amazon
-Website: https://amazonhelp.co.uk/
-Purpose: Independent shopping assistance concept
-Status: Private testing preview
+Website: Amazon Help & Complaints Guide
+Website Type: Customer Help and Information
+Contact: customerservicelivepro@gmail.com
 
-/* THANKS */
-Created with assistance from OpenAI ChatGPT.
+/* SITE */
+Last Update: 2026-12-11
+Language: English
+Platform: HTML, CSS, JavaScript
+Hosting: Vercel
 
-/* NOTICE */
-This is an independent concept and is not an official Amazon website or support channel.
-Do not submit real customer or payment information.
+/* TECHNOLOGY */
+HTML5
+CSS3
+JavaScript
+XML Sitemap
+Web App Manifest
+
+/* SEO */
+Robots: /robots.txt
+Sitemap: https://amazon-help.co.uk/sitemap.xml
+
+/* COPYRIGHT */
+Amazon and the Amazon smile logo are trademarks of their respective owners.
+Use of trademarks does not by itself imply endorsement or affiliation.
