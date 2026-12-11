@@ -1,11 +1,26 @@
+
 {
-  "name": "ShopperAssist",
-  "short_name": "ShopperAssist",
-  "description": "Independent shopping assistance concept — private testing preview.",
+  "name": "Amazon Help & Complaints Guide",
+  "short_name": "Amazon Help",
+  "description": "Independent guidance for Amazon orders, deliveries, returns, refunds and complaints.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#131921",
   "theme_color": "#131921",
-  "icons": []
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
