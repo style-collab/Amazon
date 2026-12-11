@@ -1,3 +1,5 @@
-# This is a private presentation prototype. Keep it out of search indexes.
+
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://amazon-help.co.uk/sitemap.xml
