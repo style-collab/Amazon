@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amazon-help.co.uk/sitemap.xml
+Sitemap: https://www.amazon-help.co.uk/sitemap.xml
