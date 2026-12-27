@@ -19,7 +19,7 @@ Web App Manifest
 
 /* SEO */
 Robots: /robots.txt
-Sitemap: https://amazon-help.co.uk/sitemap.xml
+Sitemap: https://amazonresolve.com/sitemap.xml
 
 /* COPYRIGHT */
 Amazon and the Amazon smile logo are trademarks of their respective owners.
