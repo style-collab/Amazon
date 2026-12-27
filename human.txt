@@ -1,26 +1,22 @@
 
 /* TEAM */
-Website: Amazon Help & Complaints Guide
-Website Type: Customer Help and Information
+Website: Amazonresolve.com
+Project: Amazon Help & Complaints Guide
+Website Type: Independent Information Website
 Contact: customerservicelivepro@gmail.com
 
 /* SITE */
-Last Update: 2026-12-11
 Language: English
-Platform: HTML, CSS, JavaScript
-Hosting: Vercel
-
-/* TECHNOLOGY */
-HTML5
-CSS3
-JavaScript
-XML Sitemap
-Web App Manifest
-
-/* SEO */
-Robots: /robots.txt
-Sitemap: https://amazonresolve.com/sitemap.xml
+Platform: HTML5, CSS3, JavaScript
+Theme: Amazon-inspired dark navy and orange
+Content: Orders, Deliveries, Returns, Refunds, Account Guidance
+Last Updated: 2026-12-27
 
 /* COPYRIGHT */
-Amazon and the Amazon smile logo are trademarks of their respective owners.
-Use of trademarks does not by itself imply endorsement or affiliation.
+All website content is amazon maintained.
+
+/* DISCLAIMER */
+This website is amazon operated.
+It is not affiliated with, sponsored by, or endorsed by Amazon.
+Amazon is a trademark of Amazon.com, Inc.
+Official support: https://www.amazonresolve.com/
